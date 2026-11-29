@@ -1,4 +1,5 @@
 import Section from '../components/layout/Section'
+import Button from '../components/ui/Button'
 import { events, services } from '../data/content'
 
 export function Services() {
@@ -18,17 +19,18 @@ export function Services() {
 
 export function Events() {
   return (
-    <Section id="events" title="Events and community" tone="gray">
+    <Section id="events" title="Events, conferences and sessions" tone="gray">
       <div className="grid gap-14">
-        {events.map(({ title, text, photos }) => (
+        {events.map(({ id, title, text, photos }) => (
           <div key={title}>
             <h3 className="text-2xl font-semibold">{title}</h3>
             <p className="mb-6 mt-2 max-w-3xl text-neutral-700">{text}</p>
             <ul className="grid grid-cols-2 gap-4 md:grid-cols-4">
-              {photos.map(({ src, alt }) => (
-                <li key={src}><img src={src} alt={alt} loading="lazy" className="aspect-[4/5] w-full border border-black object-cover" /></li>
+              {(id ? photos.slice(0, 1) : photos).map(({ src, alt }) => (
+                <li key={src}><img src={src} alt={alt} loading="lazy" className="aspect-[4/5] w-full border border-black object-cover grayscale transition duration-500 hover:grayscale-0" /></li>
               ))}
             </ul>
+            {id && <Button href={`/events#${id}`} variant="outline" className="mt-6">View photos</Button>}
           </div>
         ))}
       </div>

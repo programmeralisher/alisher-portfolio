@@ -11,9 +11,11 @@ export function Education() {
             <h3 className="text-2xl font-bold">{item.degree}</h3>
             <p className="mt-1 text-lg">{item.school}</p>
             <p className="text-neutral-600">{item.period}</p>
-            <ul className="mt-6 list-disc space-y-2 pl-5 text-neutral-800">
-              {item.highlights.map((point) => <li key={point}>{point}</li>)}
-            </ul>
+            {item.highlights.length > 0 && (
+              <ul className="mt-6 list-disc space-y-2 pl-5 text-neutral-800">
+                {item.highlights.map((point) => <li key={point}>{point}</li>)}
+              </ul>
+            )}
           </div>
         ))}
       </div>

@@ -51,7 +51,19 @@ export const education = [
     degree: 'Intermediate (FSc)',
     school: "Saint Mary's College, Rawalpindi",
     period: '2021 to 2023',
-    highlights: ['Scored 84%'],
+    highlights: ['Scored 84%', 'Served as head boy', 'Took part in intra-college competitions'],
+  },
+  {
+    degree: 'Matriculation',
+    school: 'Allied School, Tandojam campus',
+    period: '2018 to 2019',
+    highlights: ['Scored 87%', 'Managed school events and stayed active on the creative side', 'Performed in many debate and intra-school competitions'],
+  },
+  {
+    degree: 'Primary education',
+    school: 'Community Based High School',
+    period: '2011 to 2014',
+    highlights: [] as string[],
   },
 ]
 
@@ -84,6 +96,7 @@ export const projects: Project[] = [
     solution: 'A web portal with a responsive frontend wired to the backend team\u2019s REST APIs and deployed through a CI/CD pipeline.',
     role: 'Frontend Engineer on a team project during my Trainee Engineer program at Zetsol Technologies, Hyderabad.',
     stack: ['TypeScript', 'JavaScript', 'Tailwind CSS', 'REST APIs', 'CI/CD'],
+    repo: 'https://github.com/Safe-Zone-Zetsol/zt-safezone-admin',
     images: ['/images/safezone-1.jpg'],
     more: [2, 3, 4, 5].map((n) => `/images/safezone-${n}.jpg`),
   },
@@ -171,7 +184,14 @@ export const services = [
   { title: 'Frontend and API integration', text: 'Clean interfaces connected to REST APIs, Firebase or Supabase backends.' },
 ]
 
-export const events = [
+export interface EventItem {
+  id?: string
+  title: string
+  text: string
+  photos: { src: string; alt: string }[]
+}
+
+export const events: EventItem[] = [
   {
     title: 'ITCN Asia 2026, Karachi',
     text: 'Attended ITCN Asia, the annual IT and telecom expo, held this year at the Expo Centre Karachi.',
@@ -186,5 +206,11 @@ export const events = [
     title: 'School sessions on STEM, software and AI',
     text: 'Gave sessions at schools about STEM and the scope of software engineering and AI.',
     photos: [{ src: '/images/school.jpg', alt: 'Alisher Rattar presenting a STEM session in a school classroom' }],
+  },
+  {
+    id: 'nop-lums',
+    title: 'NOP at LUMS, Lahore, 2022',
+    text: 'Spent two weeks on campus at LUMS Lahore as one of a very limited number of participants selected from across Pakistan. Met a diverse group of students, enjoyed the program and learned about technology and science.',
+    photos: [1, 2, 3, 4].map((n) => ({ src: `/images/nop-${n}.jpg`, alt: `Participants of the NOP program at LUMS Lahore, photo ${n}` })),
   },
 ]

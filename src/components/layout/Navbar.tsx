@@ -8,10 +8,10 @@ const links = ['about', 'education', 'skills', 'projects', 'experience', 'creden
 export default function Navbar() {
   const [open, setOpen] = useState(false)
   return (
-    <header className="fixed inset-x-0 top-0 z-40 border-b border-black bg-white/90 backdrop-blur">
+    <header className="fixed inset-x-0 top-0 z-40 border-b border-white/20 bg-black text-white">
       <nav aria-label="Primary" className="mx-auto flex h-16 max-w-6xl items-center justify-between px-6">
         <a href="#top" className="text-xl font-extrabold tracking-tighter">AR</a>
-        <ul className={`${open ? 'flex' : 'hidden'} absolute inset-x-0 top-16 flex-col gap-4 border-b border-black bg-white p-6 md:static md:flex md:flex-row md:border-0 md:bg-transparent md:p-0`}>
+        <ul className={`${open ? 'flex' : 'hidden'} absolute inset-x-0 top-16 flex-col gap-4 border-b border-white/20 bg-black p-6 md:static md:flex md:flex-row md:border-0 md:bg-transparent md:p-0`}>
           {links.map((link) => (
             <li key={link}>
               <a href={`#${link}`} onClick={() => setOpen(false)} className="capitalize underline-offset-4 hover:underline">
@@ -21,7 +21,7 @@ export default function Navbar() {
           ))}
         </ul>
         <div className="flex items-center gap-3">
-          <Button href={site.cv} download className="hidden sm:inline-flex">CV</Button>
+          <Button href={site.cv} download variant="peach" className="hidden sm:inline-flex">CV</Button>
           <button aria-label="Toggle menu" aria-expanded={open} onClick={() => setOpen(!open)} className="md:hidden">
             {open ? <X /> : <Menu />}
           </button>

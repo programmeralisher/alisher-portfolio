@@ -7,7 +7,7 @@ export default function ProjectCard({ project: p }: { project: Project }) {
   return (
     <article className="flex flex-col border border-black bg-white p-6 transition-shadow hover:shadow-[6px_6px_0_0_#000]">
       {p.images && (
-        <img src={p.images[0]} alt={`${p.title} screenshot`} loading="lazy" className="mb-5 aspect-video w-full border border-black object-cover object-top" />
+        <img src={p.images[0]} alt={`${p.title} screenshot`} loading="lazy" className="mb-5 w-full border border-black" />
       )}
       <h3 className="text-2xl font-bold">{p.title}</h3>
       <p className="mt-1 text-neutral-600">{p.summary}</p>
