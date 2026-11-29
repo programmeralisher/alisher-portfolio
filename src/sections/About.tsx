@@ -6,13 +6,13 @@ import { site } from '../data/content'
 
 const fade = 'grayscale transition duration-500 hover:grayscale-0'
 const stickers = [
-  [siClaude, 'Claude', 'left-[-12%] top-[4%]', -12],
-  [siGithub, 'GitHub', 'left-[-16%] top-[30%]', 8],
-  [siTypescript, 'TypeScript', 'left-[-12%] top-[56%]', -6],
-  [siOpenjdk, 'Java', 'left-[-14%] top-[80%]', 10],
-  [siAmazonwebservices, 'AWS', 'right-[-12%] top-[10%]', 9],
-  [siCplusplus, 'C++', 'right-[-16%] top-[42%]', -10],
-  [siPytorch, 'PyTorch', 'right-[-12%] top-[72%]', 7],
+  [siClaude, 'Claude', 'left-[18%] top-[-10%]', -12],
+  [siGithub, 'GitHub', 'left-[-1%] top-[20%]', 8],
+  [siTypescript, 'TypeScript', 'left-[-4%] top-[56%]', -6],
+  [siOpenjdk, 'Java', 'left-[-4%] top-[90%]', 10],
+  [siAmazonwebservices, 'AWS', 'right-[-1%] top-[10%]', 9],
+  [siCplusplus, 'C++', 'right-[-7%] top-[45%]', -10],
+  [siPytorch, 'PyTorch', 'right-[-8%] top-[82%]', 7],
 ] as const
 
 export function About() {
